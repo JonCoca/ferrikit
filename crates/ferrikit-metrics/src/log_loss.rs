@@ -7,8 +7,9 @@ use ferrikit_core::validation::{
     CheckOptions, check_array_1d_or_2d, check_consistent_length, check_sample_weight,
 };
 use ferrikit_core::{Error, Float, Label, ParamValue, Result, Warning, pyfmt, warn};
-use ndarray::{Array2, ArrayView, ArrayView1, Dimension, Ix1, Ix2};
 use ferrikit_numeric::stats::average;
+use ndarray::{Array2, ArrayView, ArrayView1, Dimension, Ix1, Ix2};
+
 
 use crate::prf::numpy_str;
 
